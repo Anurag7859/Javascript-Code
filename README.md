@@ -1,2 +1,2 @@
 # Javascript-Code
-A code repo for Javascript series at chai aur code youtube channel.
+A code repo for Javascript series at chai aur code youtube channel.  Auther - Anurag Kumar
